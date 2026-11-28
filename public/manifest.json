@@ -1,0 +1,19 @@
+{
+  "name": "WokPlan — Home Kitchen & Meal Planner",
+  "short_name": "WokPlan",
+  "description": "Home kitchen inventory, T&T / 99 Ranch receipt scanner, and balanced Chinese, Cantonese, Japanese & Korean meal planner.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#C2410C",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
